@@ -1,4 +1,5 @@
 # API Documentation
+## In progress... Working hard :factory_worker: 
 
 Welcome to the BookselfAPI documentation! This page provides comprehensive information about the endpoints, request/response models, and authentication mechanisms of the API.
 
