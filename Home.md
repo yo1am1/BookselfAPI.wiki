@@ -31,7 +31,7 @@ Authorization: Bearer YOUR_ACCESS_TOKEN
 
 ### Books
 
-- [Retrieve Books](/retrieve-books)
+- [Retrieve Books](https://github.com/yo1am1/BookselfAPI/wiki/retrieve%E2%80%90books)
 - [Add New Book](#add-new-book)
 - [Get Book by ID](#get-book-by-id)
 - [Update Book by ID](#update-book-by-id)
